@@ -1,0 +1,6 @@
+{
+  "name": "إمبراطورية الظل - لعبة العصابات والسرقات",
+  "description": "لعبة متصفح استراتيجية للعصابات والسرقات بنظام 14 رتبة، مهمات وتطوير شخصية، حقيبة وتجهيز، متجر عادي ومتجر ألماس للشحن، وإنجازات محفوظة محلياً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
